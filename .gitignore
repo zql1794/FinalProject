@@ -40,6 +40,11 @@ __pycache__/
 miniconda3/
 .venv/
 
+# ===== 其他项目目录 =====
+homework/
+ai4-math/
+
 # ===== Claude Code（按需保留） =====
 # .claude/
 # .claude.json
+# .vscode/
