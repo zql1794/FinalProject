@@ -1,0 +1,38 @@
+# Git 构建产物
+build/
+*.aux
+*.log
+*.out
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.xdv
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 中间数据（由 make 生成）
+data/scan_results.npy
+data/sensitivity_results.npz
+data/trajectory_result.json
+data/trajectory_states.csv
+figures/*.png
+figures/*.mp4
+figures/*.gif
+report.pdf
+
+# 大体积数据缓存（课程提供备份）
+data/horizons_cache_2026.json
+
+# IDE
+.vscode/
+*.swp
+*.swo
+数软PROJECT.pdf

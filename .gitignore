@@ -1,0 +1,45 @@
+# ===== 系统配置 =====
+.bash_history
+.bash_logout
+.bashrc
+.bashrc.save
+.profile
+.lesshst
+.sudo_as_admin_successful
+.wget-hsts
+
+# ===== Git 配置 =====
+.gitconfig
+
+# ===== Conda / Python =====
+.condarc
+.conda/
+.anaconda/
+__pycache__/
+*.pyc
+
+# ===== Node.js / npm =====
+.npmrc
+.npm/
+.nvm/
+
+# ===== VS Code =====
+.vscode-server/
+
+# ===== 其他工具配置 =====
+.copilot/
+.dotnet/
+.astropy/
+.texlive2025/
+.config/
+.local/
+.cache/
+.claude.json.swo
+
+# ===== 虚拟环境 / 大型环境 =====
+miniconda3/
+.venv/
+
+# ===== Claude Code（按需保留） =====
+# .claude/
+# .claude.json
